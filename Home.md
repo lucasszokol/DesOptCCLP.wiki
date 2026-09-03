@@ -1,4 +1,8 @@
-# Welcome to the DesOptCCLP wiki!
+# Team Optimus Prime's Wiki
+
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/bb62a545-10dc-43e6-bf1e-f6721aec2626" />
+
+# Abstract
 
 The following is an attempt to consolidate any important information that pertains to our project(s). Think design decisions, meeting minutes, and whatnot. The hope is that this'll become an easily referrable series of threads on why we did the things we did.
 
